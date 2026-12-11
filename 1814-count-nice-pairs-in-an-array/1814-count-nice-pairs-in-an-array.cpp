@@ -29,3 +29,34 @@ int rev(int n){
         
     }
 };
+
+//Method 2nd
+// int fact(int n){
+//     int f=1;
+//     for(int i=2;i<=n;i++){
+//         f*=i;
+//     }
+//     return f;
+// }
+
+// int combi(int n,int r){
+//     return fact(n)/(fact(r)*fact(n-r));
+// }
+//   int countNicePairs(vector<int>& nums) {
+//         int n=nums.size();
+//         int count=0;
+//         unordered_map<int,int>m;
+//         for(int i=0;i<n;i++){
+//             nums[i] -= rev(nums[i]);
+//         }
+//         for(int i=0;i<n;i++){
+//           m[nums[i]]++;
+//         }
+//         for(auto x:m){
+//             int f=x.second;
+//             count +=combi(f,2);
+//         }
+//         return count;
+        
+//     }
+// };
