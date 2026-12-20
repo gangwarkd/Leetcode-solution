@@ -1,4 +1,5 @@
 class Solution {
+
     public String longestCommonPrefix(String[] strs) {
 
         if (strs == null || strs.length == 0) {
